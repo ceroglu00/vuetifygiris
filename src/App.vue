@@ -1,7 +1,8 @@
 <template>
   <v-app>
     <v-main>
-      <Home></Home>
+<!--      <Home></Home>-->
+      <Responsive></Responsive>
     </v-main>
 
 
@@ -11,4 +12,5 @@
 <script setup>
 //
 import Home from "@/pages/Home.vue";
+import Responsive from "@/pages/Responsive.vue";
 </script>
